@@ -1,0 +1,11 @@
+shipment_id,order_id,destination_city,shipment_status,shipping_cost,shipment_date
+SHP001,ORD001,Hyderabad,Delivered,1200,2025-02-01
+SHP002,ORD002,Bangalore,In Transit,800,2025-02-01
+SHP003,ORD003,Chennai,Delivered,1500,2025-02-02
+SHP004,ORD004,Mumbai,Cancelled,600,2025-02-02
+SHP005,ORD005,Delhi,Delivered,2000,2025-02-03
+SHP006,ORD006,Pune,Delivered,-100,2025-02-03
+SHP007,ORD999,Kolkata,Delivered,700,2025-02-04
+SHP008,ORD008,Goa,Delivered,500,invalid_date
+SHP009,ORD009,Vizag,In Transit,950,2025-02-05
+SHP010,ORD010,Delhi,Delivered,2500,2025-02-05

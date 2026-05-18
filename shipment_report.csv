@@ -1,0 +1,5 @@
+shipment_id,order_id,destination_city,shipment_status,shipping_cost,shipment_date
+SHP001,ORD001,Hyderabad,Delivered,1200,2025-02-01
+SHP003,ORD003,Chennai,Delivered,1500,2025-02-02
+SHP005,ORD005,Delhi,Delivered,2000,2025-02-03
+SHP010,ORD010,Delhi,Delivered,2500,2025-02-05

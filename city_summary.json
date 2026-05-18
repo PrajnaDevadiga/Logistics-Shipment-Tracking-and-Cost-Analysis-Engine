@@ -1,0 +1,14 @@
+{
+    "Chennai": {
+        "delivered_shipments": 1,
+        "total_shipping_cost": 1500.0
+    },
+    "Delhi": {
+        "delivered_shipments": 2,
+        "total_shipping_cost": 4500.0
+    },
+    "Hyderabad": {
+        "delivered_shipments": 1,
+        "total_shipping_cost": 1200.0
+    }
+}
