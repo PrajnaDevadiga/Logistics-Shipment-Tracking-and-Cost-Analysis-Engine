@@ -137,10 +137,6 @@ The dashboard uses the same validation logic via `main.validate_shipment` for co
 | Data tables          | Filterable tables and CSV downloads                       |
 | Advanced analytics   | Success rate, trends, costliest shipments                 |
 
-## Notes
 
-- Run `main.py` before relying on `shipment_report.csv` or `city_summary.json` in the dashboard’s snapshot sections.
-- Currency in the UI is shown as INR (₹).
-- Map coordinates are provided for major Indian cities in `dashboard/data_loader.py`.
 
 
